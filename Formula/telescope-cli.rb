@@ -3,8 +3,8 @@ class TelescopeCli < Formula
 
   desc "Research agent harness for finance, accounting and management decisions"
   homepage "https://github.com/yongmaengee/telescope-cli"
-  url "https://github.com/yongmaengee/telescope-cli/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "a66430b52045fa939379b4911dd651a3d9c44d551707107d33716287a0f0db0b"
+  url "https://github.com/yongmaengee/telescope-cli/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "7cd37918faee6fb989496fe63d9bbb0d9d40bc4557e99166dee18cf6ddf07f99"
   license :cannot_represent
 
   depends_on "python@3.12"
@@ -19,11 +19,12 @@ class TelescopeCli < Formula
 
   def caveats
     <<~EOS
-      첫 실행 전에 할 일:
-        1. 사용자 설정 파일은 ~/.config/telescope-cli/config.toml 이다(TELE_CONFIG 환경 변수로 바꿀 수 있다).
-        2. 모델 별칭을 등록한다: tele init --alias <별칭> --base-url <주소> --model <모델 이름>
-        3. 키는 설정에 적지 않는다. 키가 든 환경 변수의 이름만 --api-key-env로 적는다.
-      설치는 사용자 설정과 워크스페이스를 만들지 않는다. 워크스페이스는 tele new <폴더>로 만든다.
+      tele 을 치면 대화 화면이 바로 뜬다.
+        - 처음이면 화면 안에서 모델 주소, 모델 이름, 키가 든 환경 변수의 이름을 묻는다(키 값은 묻지 않는다).
+        - 키는 export TELE_LLM_KEY=<키> 처럼 환경 변수로 넣는다.
+        - 워크스페이스 밖에서 열면 기본 워크스페이스(~/.local/share/telescope-cli/default)를 연다.
+        - / 를 치면 명령 목록, exit 로 끝낸다.
+      사용자 설정 파일: ~/.config/telescope-cli/config.toml (TELE_CONFIG 로 바꿀 수 있다)
     EOS
   end
 
