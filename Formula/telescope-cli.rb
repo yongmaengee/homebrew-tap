@@ -3,8 +3,8 @@ class TelescopeCli < Formula
 
   desc "Research agent harness for finance, accounting and management decisions"
   homepage "https://github.com/yongmaengee/telescope-cli"
-  url "https://github.com/yongmaengee/telescope-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "818b700002c0c41489d33f8d819d6cd9c914ef4a1aaa0ab830551c5784ed0b89"
+  url "https://github.com/yongmaengee/telescope-cli/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "fb0de4db42c4ec19d8e85fd522777bd68bc672358105e18d662bf1cb6a6d972c"
   license :cannot_represent
 
   depends_on "python@3.12"
