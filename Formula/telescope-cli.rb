@@ -1,8 +1,8 @@
 class TelescopeCli < Formula
   desc "Terminal assistant that answers finance questions from telescope filings"
   homepage "https://github.com/vamos-team/telescope-cli"
-  url "https://github.com/vamos-team/telescope-cli/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "d225657468f42a456fcd9170359eb4701c0c2a01ad9103810262581c35a16304"
+  url "https://github.com/vamos-team/telescope-cli/archive/refs/tags/v1.2.2.tar.gz"
+  sha256 "a72fa26bd7487cff8007fd9119fb42aea94c4d9a0955031319a1bf112435004b"
   license :cannot_represent
 
   depends_on "go" => :build
@@ -17,7 +17,7 @@ class TelescopeCli < Formula
     <<~EOS
       stella 를 치면 대화 화면이 뜹니다.
         - 처음이면 화면 안에서 /login 으로 로그인하고 /folder 로 사내 자료 폴더를 정합니다.
-        - Claude Code 가 설치되어 있어야 합니다. 없으면 먼저 설치하고 claude auth login 을 한 번 실행합니다.
+        - Claude Code 로 답하려면 Claude Code 가 설치되어 있어야 합니다. 없으면 화면 안에서 /api 로 OpenAI 호환 API 를 골라도 됩니다.
         - / 를 치면 명령 목록이 뜨고, exit 로 끝냅니다.
       0.3.0 까지의 tele 명령은 없어졌습니다. 이 판부터는 stella 를 씁니다.
       설정 파일: ~/.config/stella/config.json (STELLA_CONFIG 로 바꿀 수 있습니다)
