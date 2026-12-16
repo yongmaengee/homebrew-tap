@@ -1,8 +1,8 @@
 class TelescopeCli < Formula
   desc "Terminal assistant that answers finance questions from telescope filings"
   homepage "https://github.com/vamos-team/telescope-cli"
-  url "https://github.com/vamos-team/telescope-cli/archive/refs/tags/v1.2.5.tar.gz"
-  sha256 "a2a274fa534a2e5216b11f10e4b93cb5e39b213e0a1278e634ae3ced60a013e6"
+  url "https://github.com/vamos-team/telescope-cli/archive/refs/tags/v1.2.6.tar.gz"
+  sha256 "94db91fb54417f6d45b6d2925876c56535db1408b321c6363f6d06bca0339a90"
   license :cannot_represent
 
   depends_on "go" => :build
